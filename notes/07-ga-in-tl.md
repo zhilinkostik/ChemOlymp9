@@ -35,7 +35,7 @@ $2In + 6KOH + 6H_2O \rightarrow 2K_3[In(OH)_6] + 3H_2$
 
 • $Tl^+$ — обычный катион
 
-$2Tl(NO_3)_3 + 3K_2S \rightarrow Tl_2S\downarrow + 2S\downarrow + 6KNO_3$
+$2Tl(NO_3)_3 + 3K_2S \rightarrow Tl_2S\downarrow + 2S\downarrow + 6KNO_3$ ⚠️ требует проверки — не сходитсяTl (слева 6, справа 2); возможно, intended: $Tl_2S + 3KNO_3$
 
 $Tl_2S_3$ — не существует, т.к. $Tl^{3+}$ — окислитель, а $S^{2-}$ — восстановитель.
 
@@ -47,7 +47,7 @@ $X^+[XHal_4]^-$ ; ($X = Al, Ga, In, Tl$)
 
 • $Ga_2Cl_4 = Ga^{+1}[Ga^{+3}Cl_4]$ (смесь $Ga^{+1}$ и $Ga^{+3}$)
 
-$2B + 4BCl_3 \rightarrow (t^\circ) 3B_2Cl_4$ , но $TlCl_3 \cdot 2DMSO$
+$2B + 4BCl_3 \rightarrow (t^\circ) 3B_2Cl_4$ . Примечание: $TlCl_3 \cdot 2DMSO$ в конспекте оформлено с ошибкой — трийодид титана(III) не образуется при реакции с DMSO (см. стр. 84); на самом месте соединения $Tl^+I_3$ (трійодид)
 
 $DMSO = (H_3C)_2S{=}O$ (структурная формула диметилсульфоксида с пометкой: не плоский)
 
@@ -83,17 +83,17 @@ $Tl_2O + H_2O \rightarrow 2TlOH$ ← сильное основание
 
 $Tl_2O_3 + 6HCl \rightarrow 2TlCl\downarrow + 2Cl_2 + 3H_2O$
 
-$Tl(NO_3)_3 + 3KI \rightarrow TlI\downarrow + I_2 + 2KNO_3$
+$Tl(NO_3)_3 + 3KI \rightarrow TlI\downarrow + I_2 + 2KNO_3$ ⚠️ требует проверки — не сходится K (слева 3, справа 2); верный вариант: $2Tl(NO_3)_3 + 6KI \rightarrow 2TlI\downarrow + I_2 + 6KNO_3$
 
-$2Tl(NO_3)_3 + 3(NH_4)_2S \rightarrow Tl_2S\downarrow + 6NH_4NO_3 + 2S\downarrow$
+$2Tl(NO_3)_3 + 3(NH_4)_2S \rightarrow Tl_2S\downarrow + 6NH_4NO_3 + 2S\downarrow$ ⚠️ требует проверки — не сходится Tl (слева 6, справа 2) и H (слева 24, справа 24); возможно, intended: $Tl_2S + 6KNO_3$ (с заменой $K_2S$)
 
-$2Tl(NO_3)_3 + 6KOH \rightarrow Tl_2O_3 + 6KNO_3 + 3H_2O$
+$2Tl(NO_3)_3 + 6KOH \rightarrow Tl_2O_3 + 6KNO_3 + 3H_2O$ ⚠️ требует проверки — не сходится Tl (слева 6, справа 2); верный баланс: $Tl(NO_3)_3 + 3KOH \rightarrow \frac{1}{2}Tl_2O_3 + 3KNO_3 + \frac{3}{2}H_2O$
 
 $[Tl(18\text{-crown-}6)]^+[PF_6]^-$
 
 $Tl(OH)_3$ — не существует ; $2Tl(OH)_3 \rightarrow Tl_2O_3 + 3H_2O$
 
-$2TlNO_3 + 6KOH + 2Br_2 \rightarrow Tl_2O_3\downarrow + 2KNO_3 + 4KBr + 3H_2O$
+$2TlNO_3 + 6KOH + 2Br_2 \rightarrow Tl_2O_3\downarrow + 2KNO_3 + 4KBr + 3H_2O$ ⚠️ требует проверки — не сходится O (слева 12, справа 8); верный вариант: $4TlNO_3 + 8KOH + 4Br_2 \rightarrow 2Tl_2O_3\downarrow + 4KNO_3 + 8KBr + 6H_2O$
 
 ## См. также:
 
