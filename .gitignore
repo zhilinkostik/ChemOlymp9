@@ -1,0 +1,5 @@
+# Ignore literature folder (PDFs and large files)
+literature/
+
+# Ignore literature index database
+.lit_index/
